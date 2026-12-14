@@ -6,6 +6,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Changed
+
+- Development and documentation use fairdm-docs 0.0.3, mvp-shared 0.7.0 and sphinx-daisyui 0.4.0.
+
 ## [v0.3.0] - 2026-11-12
 
 ### Added
