@@ -17,5 +17,9 @@ standards/documentation
 standards/django
 ```
 
+## Recording a change
+
+Changes are recorded as a file in `changelog.d/`, not as an edit to `CHANGELOG.md`. Run `uvx --from "scriv[toml]" scriv create` and describe the change under a heading such as `### Added`, `### Changed` or `### Fixed`. Releasing collects the files into `CHANGELOG.md`.
+
 The [roadmap](https://github.com/django-mvp/django-page-tours/blob/main/docs/ROADMAP.md) sets out
 what is built next.
