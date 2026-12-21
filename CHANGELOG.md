@@ -6,6 +6,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Changed
+
+- The documentation is built with fairdm-docs at 05c0642 (its 0.0.4 release) and sphinx-daisyui 0.6.0
+
 ## [v0.3.1] - 2026-12-14
 
 ### Changed
