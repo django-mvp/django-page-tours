@@ -6,6 +6,18 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+<!-- scriv-insert-here -->
+
+## [v0.3.2] - 2026-12-28
+
+### Changed
+
+- The documentation is built with fairdm-docs at 05c0642 (its 0.0.4 release) and sphinx-daisyui 0.6.0
+
+- A draft pull request, and one that changes only documentation or a release, no longer runs the test suite. A change to the code or its configuration still does. A failure of the tests on `main` opens an issue, and a lock file conflict between `main` and an open pull request is resolved automatically.
+
+- mvp-shared 0.8.0 and the latest fairdm-docs are used for development and the documentation build.
+
 ## [v0.3.1] - 2026-12-14
 
 ### Changed
