@@ -574,7 +574,7 @@ docs = [
 requires-dist = [{ name = "django", specifier = ">=5.2" }]
 
 [package.metadata.requires-dev]
-dev = [{ name = "mvp-shared", extras = ["dev", "test"], git = "https://github.com/django-mvp/shared.git?tag=v0.7.0" }]
+dev = [{ name = "mvp-shared", extras = ["dev", "test"], git = "https://github.com/django-mvp/shared.git?tag=v0.8.0" }]
 docs = [{ name = "fairdm-docs", git = "https://github.com/FAIR-DM/fairdm-docs" }]
 
 [[package]]
@@ -789,7 +789,7 @@ wheels = [
 [[package]]
 name = "fairdm-docs"
 version = "0.0.4"
-source = { git = "https://github.com/FAIR-DM/fairdm-docs#05c064234e47adb6012e4f980386199d3b5ed8bf" }
+source = { git = "https://github.com/FAIR-DM/fairdm-docs#08ce9ee2c51e03c44b2d2cbc5756bbd1f67bdf53" }
 dependencies = [
     { name = "docutils" },
     { name = "jinja2" },
@@ -1308,8 +1308,8 @@ wheels = [
 
 [[package]]
 name = "mvp-shared"
-version = "0.7.0"
-source = { git = "https://github.com/django-mvp/shared.git?tag=v0.7.0#9b55ba4d6c387eece72d817381f6f561578f4c92" }
+version = "0.8.0"
+source = { git = "https://github.com/django-mvp/shared.git?tag=v0.8.0#212109a53f9cc55c6cfbb4c8ea07ece9b05fabe3" }
 
 [package.optional-dependencies]
 dev = [
