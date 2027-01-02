@@ -5,7 +5,7 @@
 
 Home <self>
 Developer guide <developer/index>
-Reference <reference/api/index>
+Reference <reference/index>
 Contributing <contributing/index>
 Changelog <https://github.com/django-mvp/django-page-tours/blob/main/CHANGELOG.md>
 ```
@@ -95,10 +95,12 @@ and translation.
 
 ## Next steps
 
-- [Developer guide](developer/index.md): installing the package, [adding a tour to a page](developer/tours.md),
-  [replaying a tour](developer/replaying-a-tour.md), [tours from reusable apps](developer/tours-from-reusable-apps.md)
-  and [styling tours](developer/styling-tours.md).
-- [Reference](reference/api/index): the Python API.
+- [Developer guide](developer/index.md): [installing the package](developer/installation.md),
+  [adding a tour to a page](developer/tours.md), [hints](developer/hints.md),
+  [checklists](developer/checklists.md), [wording every tour on the site](developer/site-text.md),
+  [replaying a tour](developer/replaying-a-tour.md), [tours from reusable apps](developer/tours-from-reusable-apps.md),
+  [styling tours](developer/styling-tours.md) and [using it with django-mvp](developer/with-django-mvp.md).
+- [Reference](reference/index.md): the settings, the system checks, the static files and the Python API.
 
 ## About the project
 
